@@ -1,0 +1,41 @@
+package com.example.demo.exception;
+
+import java.time.LocalDate;
+
+public class ExceptionResponseClass {
+	private String errorMessage;
+	private LocalDate dateOfException;
+	private int stateCode;
+
+	public ExceptionResponseClass(String errorMessage, LocalDate dateOfException, int stateCode) {
+		super();
+		this.errorMessage = errorMessage;
+		this.dateOfException = dateOfException;
+		this.stateCode = stateCode;
+	}
+
+	public String getErrorMessage() {
+		return errorMessage;
+	}
+
+	public void setErrorMessage(String errorMessage) {
+		this.errorMessage = errorMessage;
+	}
+
+	public LocalDate getDateOfException() {
+		return dateOfException;
+	}
+
+	public void setDateOfException(LocalDate dateOfException) {
+		this.dateOfException = dateOfException;
+	}
+
+	public int getStateCode() {
+		return stateCode;
+	}
+
+	public void setStateCode(int stateCode) {
+		this.stateCode = stateCode;
+	}
+
+}
